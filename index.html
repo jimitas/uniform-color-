@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ユニフォームカラーコーディネーター</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎨 ユニフォームカラーコーディネーター</h1>
+            <p>サッカーユニフォームの色組み合わせを試してみよう！</p>
+        </header>
+
+        <main>
+            <div class="uniform-display">
+                <div class="uniform-container">
+                    <canvas id="uniform-canvas" width="400" height="500"></canvas>
+                </div>
+                <button id="copy-image-btn" class="copy-button">
+                    📋 画像をコピー
+                </button>
+                <div id="copy-feedback" class="feedback-message"></div>
+            </div>
+
+            <div class="color-controls">
+                <div class="control-group">
+                    <div class="color-input">
+                        <label for="vest-color">ベスト</label>
+                        <input type="color" id="vest-color" value="#ffffff">
+                        <span id="vest-hex">#FFFFFF</span>
+                        <div class="color-palette" id="vest-palette">
+                            <button class="color-btn" data-color="#ffffff" style="background: #ffffff" title="白"></button>
+                            <button class="color-btn" data-color="#000000" style="background: #000000" title="黒"></button>
+                            <button class="color-btn" data-color="#ff0000" style="background: #ff0000" title="赤"></button>
+                            <button class="color-btn" data-color="#0066cc" style="background: #0066cc" title="青"></button>
+                            <button class="color-btn" data-color="#00aa00" style="background: #00aa00" title="緑"></button>
+                            <button class="color-btn" data-color="#ffcc00" style="background: #ffcc00" title="黄"></button>
+                            <button class="color-btn" data-color="#ff6600" style="background: #ff6600" title="オレンジ"></button>
+                            <button class="color-btn" data-color="#9900cc" style="background: #9900cc" title="紫"></button>
+                            <button class="color-btn" data-color="#ff3399" style="background: #ff3399" title="ピンク"></button>
+                            <button class="color-btn" data-color="#666666" style="background: #666666" title="グレー"></button>
+                            <button class="color-btn" data-color="#8b4513" style="background: #8b4513" title="茶"></button>
+                            <button class="color-btn" data-color="#006666" style="background: #006666" title="ターコイズ"></button>
+                        </div>
+                    </div>
+
+                    <div class="color-input">
+                        <label for="pants-color">パンツ</label>
+                        <input type="color" id="pants-color" value="#ffffff">
+                        <span id="pants-hex">#FFFFFF</span>
+                        <div class="color-palette" id="pants-palette">
+                            <button class="color-btn" data-color="#ffffff" style="background: #ffffff" title="白"></button>
+                            <button class="color-btn" data-color="#000000" style="background: #000000" title="黒"></button>
+                            <button class="color-btn" data-color="#ff0000" style="background: #ff0000" title="赤"></button>
+                            <button class="color-btn" data-color="#0066cc" style="background: #0066cc" title="青"></button>
+                            <button class="color-btn" data-color="#00aa00" style="background: #00aa00" title="緑"></button>
+                            <button class="color-btn" data-color="#ffcc00" style="background: #ffcc00" title="黄"></button>
+                            <button class="color-btn" data-color="#ff6600" style="background: #ff6600" title="オレンジ"></button>
+                            <button class="color-btn" data-color="#9900cc" style="background: #9900cc" title="紫"></button>
+                            <button class="color-btn" data-color="#ff3399" style="background: #ff3399" title="ピンク"></button>
+                            <button class="color-btn" data-color="#666666" style="background: #666666" title="グレー"></button>
+                            <button class="color-btn" data-color="#8b4513" style="background: #8b4513" title="茶"></button>
+                            <button class="color-btn" data-color="#006666" style="background: #006666" title="ターコイズ"></button>
+                        </div>
+                    </div>
+
+                    <div class="color-input">
+                        <label for="socks-color">靴下</label>
+                        <input type="color" id="socks-color" value="#ffffff">
+                        <span id="socks-hex">#FFFFFF</span>
+                        <div class="color-palette" id="socks-palette">
+                            <button class="color-btn" data-color="#ffffff" style="background: #ffffff" title="白"></button>
+                            <button class="color-btn" data-color="#000000" style="background: #000000" title="黒"></button>
+                            <button class="color-btn" data-color="#ff0000" style="background: #ff0000" title="赤"></button>
+                            <button class="color-btn" data-color="#0066cc" style="background: #0066cc" title="青"></button>
+                            <button class="color-btn" data-color="#00aa00" style="background: #00aa00" title="緑"></button>
+                            <button class="color-btn" data-color="#ffcc00" style="background: #ffcc00" title="黄"></button>
+                            <button class="color-btn" data-color="#ff6600" style="background: #ff6600" title="オレンジ"></button>
+                            <button class="color-btn" data-color="#9900cc" style="background: #9900cc" title="紫"></button>
+                            <button class="color-btn" data-color="#ff3399" style="background: #ff3399" title="ピンク"></button>
+                            <button class="color-btn" data-color="#666666" style="background: #666666" title="グレー"></button>
+                            <button class="color-btn" data-color="#8b4513" style="background: #8b4513" title="茶"></button>
+                            <button class="color-btn" data-color="#006666" style="background: #006666" title="ターコイズ"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="reset-btn" class="reset-button">
+                    🔄 色をリセット
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
